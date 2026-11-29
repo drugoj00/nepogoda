@@ -14,22 +14,26 @@
 
 ## Download
 
-**Version 1.0.** [MyNepogoda-1.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 2.0.** [MyNepogoda-2.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `b16c0bd489391225627b84f82ad4dbc2ab11d434f34d5a24dabf059e659caadf`
+SHA-256: `071bacba126d6d7f2b2f35ed1ac09ee3ebb2a6e47b60492a235fac2fe1de047a`
 
 ## Features
 
 - Forecast: now, by hours and by days (each day opens into night, morning, day and evening)
 - 16 weather sources and an Auto mode: 9 work without a key, 7 need your own key
-- Widgets in 10 sizes and 10 looks; forecast by days, by hours or every 3 hours
+- Widgets in 10 sizes and 10 looks; forecast by days, by hours or every 3 hours; the clock, the city name and the divider line can be hidden
 - 38 fonts for the clock and the text, your own TTF or OTF file, 6 weather icon sets, colors and backgrounds
 - Your own app on a tap on the clock, the weather or the date
 - Live wallpapers with sun, moon phases, stars, clouds, rain, snow, storm, fog and frost; every effect has its own settings
 - Wallpapers from the internet: picture of the day or random (Wikimedia Commons, NASA, Openverse; Pexels and Unsplash with your key)
 - Weather in the notification bar with the temperature on the icon
 - Update interval from 15 minutes to 12 hours or manual
-- Works with touch and with a TV remote; dark and light theme
+- Update from the app: it checks for a new version once a day (can be turned off)
+- Settings to a file and back
+- Your own background from photos or from a file; the phone wallpaper (Android 12 and below)
+- The wallpaper picture moves when swiping home screens
+- Works with touch and with a TV remote (the keyboard opens only on OK); dark and light theme
 
 ## Screenshots
 
@@ -39,13 +43,13 @@ SHA-256: `b16c0bd489391225627b84f82ad4dbc2ab11d434f34d5a24dabf059e659caadf`
 
 ## Requirements
 
-Android 6.0 or newer. Tested on Android 17 (emulator) and Android 6 TV (emulator); installed on a Samsung phone and a TV box, where only part of the features was checked. Widgets on TV were not tested.
+Android 6.0 or newer. Version 2.0 was tested on Android 17, Android 11 and Android 6 TV emulators; on an Android 9 TV box part of the features was checked with the remote. It is installed on a Samsung phone with Android 15, where the new features were not checked. Widgets on TV were not tested.
 
 Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font License and Apache 2.0.
 
 ## What is sent to the internet
 
-Weather and wallpapers come from the services listed above. They receive the place you ask about and your IP address. If no city is set, the place is detected by IP address (ipwho.is, ipapi.co or geojs.io).
+Weather and wallpapers come from the services listed above. They receive the place you ask about and your IP address. If no city is set, the place is detected by IP address (ipwho.is, ipapi.co or geojs.io). Once a day the app asks GitHub whether a new version is out (this can be turned off).
 
 ## News and help
 
