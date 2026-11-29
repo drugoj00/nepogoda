@@ -1,2 +1,59 @@
-# nepogoda
-Моя Непогода (My Nepogoda): weather, clock widgets and live wallpapers for Android, Android TV and TV boxes
+[English](README.md) · [Русский](README.ru.md) · [Українська](README.uk.md)
+
+🌐 All our programs: https://drugoj00.github.io/
+
+<img src="icon.png" alt="" width="96" align="right">
+
+# My Nepogoda
+
+**Weather, clock widgets and live wallpapers for Android phones, Android TV and TV boxes. No ads.**
+
+![My Nepogoda](banner.png)
+
+⭐ If the app is useful, please star this repository: it costs nothing and helps others find it.
+
+## Download
+
+**Version 1.0.** [MyNepogoda-1.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+
+SHA-256: `b16c0bd489391225627b84f82ad4dbc2ab11d434f34d5a24dabf059e659caadf`
+
+## Features
+
+- Forecast: now, by hours and by days (each day opens into night, morning, day and evening)
+- 16 weather sources and an Auto mode: 9 work without a key, 7 need your own key
+- Widgets in 10 sizes and 10 looks; forecast by days, by hours or every 3 hours
+- 38 fonts for the clock and the text, your own TTF or OTF file, 6 weather icon sets, colors and backgrounds
+- Your own app on a tap on the clock, the weather or the date
+- Live wallpapers with sun, moon phases, stars, clouds, rain, snow, storm, fog and frost; every effect has its own settings
+- Wallpapers from the internet: picture of the day or random (Wikimedia Commons, NASA, Openverse; Pexels and Unsplash with your key)
+- Weather in the notification bar with the temperature on the icon
+- Update interval from 15 minutes to 12 hours or manual
+- Works with touch and with a TV remote; dark and light theme
+
+## Screenshots
+
+<img src="screenshots/p1_widget.png" width="215" alt=""> <img src="screenshots/p2_forecast.png" width="215" alt=""> <img src="screenshots/p3_days.png" width="215" alt=""> <img src="screenshots/p4_wallpaper.png" width="215" alt=""> <img src="screenshots/p5_internet.png" width="215" alt=""> <img src="screenshots/p6_widget_setup.png" width="215" alt=""> <img src="screenshots/p7_fonts.png" width="215" alt="">
+
+<img src="screenshots/t1_forecast.png" width="430" alt=""> <img src="screenshots/t2_day.png" width="430" alt=""> <img src="screenshots/t3_rain.png" width="430" alt="">
+
+## Requirements
+
+Android 6.0 or newer. Tested on Android 17 (emulator) and Android 6 TV (emulator); installed on a Samsung phone and a TV box, where only part of the features was checked. Widgets on TV were not tested.
+
+Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font License and Apache 2.0.
+
+## What is sent to the internet
+
+Weather and wallpapers come from the services listed above. They receive the place you ask about and your IP address. If no city is set, the place is detected by IP address (ipwho.is, ipapi.co or geojs.io).
+
+## News and help
+
+- Telegram: [t.me/PhoneInWindowSound](https://t.me/PhoneInWindowSound)
+
+## Support the project
+
+The app is free. If you find it useful, you can support development with a bank card, Google Pay or USDT. For USDT use the TRON (TRC20) network only: coins sent over another network are lost.
+
+- Card or Google Pay (from 50 UAH): https://secure.wayforpay.com/button/bba92579a4647
+- USDT (TRON TRC20): `TXk32CLkwJryTqhmkw6urcM5CacJgPsSpJ`
