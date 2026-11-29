@@ -14,14 +14,14 @@
 
 ## Download
 
-**Version 2.0.** [MyNepogoda-2.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 3.0.** [MyNepogoda-3.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `071bacba126d6d7f2b2f35ed1ac09ee3ebb2a6e47b60492a235fac2fe1de047a`
+SHA-256: `6e0e72581f082a725060d5d5ba57b50e2de5d3a3677f600119e1183a4544f7a3`
 
 ## Features
 
 - Forecast: now, by hours and by days (each day opens into night, morning, day and evening)
-- 16 weather sources and an Auto mode: 9 work without a key, 7 need your own key
+- 17 weather sources and an Auto mode: 9 work without a key, 8 need your own key
 - Widgets in 10 sizes and 10 looks; forecast by days, by hours or every 3 hours; the clock, the city name and the divider line can be hidden
 - 38 fonts for the clock and the text, your own TTF or OTF file, 6 weather icon sets, colors and backgrounds
 - Your own app on a tap on the clock, the weather or the date
@@ -43,7 +43,7 @@ SHA-256: `071bacba126d6d7f2b2f35ed1ac09ee3ebb2a6e47b60492a235fac2fe1de047a`
 
 ## Requirements
 
-Android 6.0 or newer. Version 2.0 was tested on Android 17, Android 11 and Android 6 TV emulators; on an Android 9 TV box part of the features was checked with the remote. It is installed on a Samsung phone with Android 15, where the new features were not checked. Widgets on TV were not tested.
+Android 6.0 or newer. In version 3.0 choosing the new source was checked on an Android 17 emulator, without a real enterprise key; start-up was checked on an Android 9 TV box. The other features were checked in version 2.0 (Android 17, Android 11 and Android 6 TV emulators, an Android 9 TV box). Widgets on TV were not tested.
 
 Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font License and Apache 2.0.
 
