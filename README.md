@@ -37,7 +37,7 @@ SHA-256: `071bacba126d6d7f2b2f35ed1ac09ee3ebb2a6e47b60492a235fac2fe1de047a`
 
 ## Screenshots
 
-<img src="screenshots/p1_widget.png" width="215" alt=""> <img src="screenshots/p2_forecast.png" width="215" alt=""> <img src="screenshots/p3_days.png" width="215" alt=""> <img src="screenshots/p4_wallpaper.png" width="215" alt=""> <img src="screenshots/p5_internet.png" width="215" alt=""> <img src="screenshots/p6_widget_setup.png" width="215" alt=""> <img src="screenshots/p7_fonts.png" width="215" alt="">
+<img src="screenshots/p1_widget.png" width="215" alt=""> <img src="screenshots/p2_forecast.png" width="215" alt=""> <img src="screenshots/p3_days.png" width="215" alt=""> <img src="screenshots/p4_wallpaper.png" width="215" alt=""> <img src="screenshots/p5_internet.png" width="215" alt=""> <img src="screenshots/p6_widget_setup.png" width="215" alt=""> <img src="screenshots/p7_fonts.png" width="215" alt=""> <img src="screenshots/p8_widget_options.png" width="215" alt=""> <img src="screenshots/p9_file_update.png" width="215" alt="">
 
 <img src="screenshots/t1_forecast.png" width="430" alt=""> <img src="screenshots/t2_day.png" width="430" alt=""> <img src="screenshots/t3_rain.png" width="430" alt="">
 
