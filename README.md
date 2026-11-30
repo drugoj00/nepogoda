@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 3.0.** [MyNepogoda-3.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 4.0.** [MyNepogoda-4.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `6e0e72581f082a725060d5d5ba57b50e2de5d3a3677f600119e1183a4544f7a3`
+SHA-256: `8aed322408ee0ed3211237ecb05e9886c7e562a4d123acf1a15a4ae4558d7652`
 
 ## Features
 
@@ -32,8 +32,9 @@ SHA-256: `6e0e72581f082a725060d5d5ba57b50e2de5d3a3677f600119e1183a4544f7a3`
 - Update from the app: it checks for a new version once a day (can be turned off)
 - Settings to a file and back
 - Your own background from photos or from a file; the phone wallpaper (Android 12 and below)
-- The wallpaper picture moves when swiping home screens
-- Works with touch and with a TV remote (the keyboard opens only on OK); dark and light theme
+- The wallpaper picture moves when swiping home screens: you set how far and how smoothly
+- “Custom color” wallpaper mode; limit for the weather animation time and a “Battery use” setting
+- Works with touch and with a TV remote (the keyboard opens only on OK); dark and light theme, 5 main colors
 
 ## Screenshots
 
@@ -43,7 +44,7 @@ SHA-256: `6e0e72581f082a725060d5d5ba57b50e2de5d3a3677f600119e1183a4544f7a3`
 
 ## Requirements
 
-Android 6.0 or newer. In version 3.0 choosing the new source was checked on an Android 17 emulator, without a real enterprise key; start-up was checked on an Android 9 TV box. The other features were checked in version 2.0 (Android 17, Android 11 and Android 6 TV emulators, an Android 9 TV box). Widgets on TV were not tested.
+Android 6.0 or newer. In version 4.0 start-up, the forecast and the Wallpaper tab were checked on an Android 17 emulator; the new live wallpaper settings were checked on a Samsung phone with Android 15 and were not checked on a TV or with a remote. Widgets on TV were not tested.
 
 Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font License and Apache 2.0.
 
