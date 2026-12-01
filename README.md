@@ -14,13 +14,15 @@
 
 ## Download
 
-**Version 4.0.** [MyNepogoda-4.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 5.0.** [MyNepogoda-5.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `8aed322408ee0ed3211237ecb05e9886c7e562a4d123acf1a15a4ae4558d7652`
+SHA-256: `38be03add59cbcbe4143eaa90ea7b1149f0e4e0d5198e31bf9dcb3bd3610e24d`
 
 ## Features
 
 - Forecast: now, by hours and by days (each day opens into night, morning, day and evening)
+- “Picture by hour”: scroll the forecast hours with a finger or the TV remote and the whole picture moves to that time (sky, sun, moon and stars, clouds, rain and snow, clock, date, readings); below are sunrise, sunset, the moon and the list of all days
+- “Panel background” setting for “Picture by hour”: the dark background under the text is off by default and can be brought back with a slider up to 100%
 - 17 weather sources and an Auto mode: 9 work without a key, 8 need your own key
 - Widgets in 10 sizes and 10 looks; forecast by days, by hours or every 3 hours; the clock, the city name and the divider line can be hidden
 - 38 fonts for the clock and the text, your own TTF or OTF file, 6 weather icon sets, colors and backgrounds
@@ -33,7 +35,8 @@ SHA-256: `8aed322408ee0ed3211237ecb05e9886c7e562a4d123acf1a15a4ae4558d7652`
 - Settings to a file and back
 - Your own background from photos or from a file; the phone wallpaper (Android 12 and below)
 - The wallpaper picture moves when swiping home screens: you set how far and how smoothly
-- “Custom color” wallpaper mode; limit for the weather animation time and a “Battery use” setting
+- “Custom color” wallpaper mode; limit for the weather animation time (after it the picture freezes or the effects are removed) and a “Battery use” setting
+- Camera instead of the background photo and a 3D tilt of the background on the live wallpaper: both are off by default; these items are not shown on a TV or TV box
 - Works with touch and with a TV remote (the keyboard opens only on OK); dark and light theme, 5 main colors
 
 ## Screenshots
@@ -44,13 +47,13 @@ SHA-256: `8aed322408ee0ed3211237ecb05e9886c7e562a4d123acf1a15a4ae4558d7652`
 
 ## Requirements
 
-Android 6.0 or newer. In version 4.0 start-up, the forecast and the Wallpaper tab were checked on an Android 17 emulator; the new live wallpaper settings were checked on a Samsung phone with Android 15 and were not checked on a TV or with a remote. Widgets on TV were not tested.
+Android 6.0 or newer. In version 5.0 “Picture by hour” and the “Panel background” setting were checked on an Android 17 emulator and with a remote on an Android 7.1 TV emulator (the last fix of the current hour was not re-checked on TV). The camera background was checked on an Android 17 emulator and, in a preliminary build, on a Samsung phone with Android 15 (the camera picture itself and the tilt movement were not checked there by eye). The released file was not checked on a real phone or TV box. Android 6 was not checked. Widgets on TV were not tested.
 
 Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font License and Apache 2.0.
 
 ## What is sent to the internet
 
-Weather and wallpapers come from the services listed above. They receive the place you ask about and your IP address. If no city is set, the place is detected by IP address (ipwho.is, ipapi.co or geojs.io). Once a day the app asks GitHub whether a new version is out (this can be turned off).
+Weather and wallpapers come from the services listed above. They receive the place you ask about and your IP address. If no city is set, the place is detected by IP address (ipwho.is, ipapi.co or geojs.io). Once a day the app asks GitHub whether a new version is out (this can be turned off). Camera permission: it is needed only for the “Camera instead of the background” item, which is off by default; the permission is asked when you turn it on, and camera frames are not saved or sent anywhere.
 
 ## News and help
 
