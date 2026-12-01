@@ -14,7 +14,7 @@
 
 ## Завантажити
 
-**Версія 5.0.** [MyNepogoda-5.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Усі випуски](https://github.com/drugoj00/nepogoda/releases)
+**Версія 5.1.** [MyNepogoda-5.1.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Усі випуски](https://github.com/drugoj00/nepogoda/releases)
 
 SHA-256: `38be03add59cbcbe4143eaa90ea7b1149f0e4e0d5198e31bf9dcb3bd3610e24d`
 
