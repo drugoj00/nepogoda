@@ -14,16 +14,16 @@
 
 ## Download
 
-**Version 6.0.** [MyNepogoda-6.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 7.0.** [MyNepogoda-7.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `38be03add59cbcbe4143eaa90ea7b1149f0e4e0d5198e31bf9dcb3bd3610e24d`
+SHA-256: `b2508042346937851b121746990acca5e4cf9e9331f0933ff7181afe6aa6314e`
 
 ## Features
 
 - Forecast: now, by hours and by days (each day opens into night, morning, day and evening)
 - “Picture by hour”: scroll the forecast hours with a finger or the TV remote and the whole picture moves to that time (sky, sun, moon and stars, clouds, rain and snow, clock, date, readings); below are sunrise, sunset, the moon and the list of all days
 - “Panel background” setting for “Picture by hour”: the dark background under the text is off by default and can be brought back with a slider up to 100%
-- 17 weather sources and an Auto mode: 9 work without a key, 8 need your own key
+- 18 weather sources and an Auto mode: 9 work without a key, 9 need your own key
 - Widgets in 10 sizes and 10 looks; forecast by days, by hours or every 3 hours; the clock, the city name and the divider line can be hidden
 - 38 fonts for the clock and the text, your own TTF or OTF file, 6 weather icon sets, colors and backgrounds
 - Your own app on a tap on the clock, the weather or the date
