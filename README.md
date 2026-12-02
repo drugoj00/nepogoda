@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 8.0.** [MyNepogoda-8.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 9.0.** [MyNepogoda-9.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `fedc39fd7cf175841d17b25071be5bbc08ae06328209b3636fdb72b2bdad6e55`
+SHA-256: `a9f4e85762b25e3c035c0dba70fb5008068f43f9c1708cb8090ac76cf77f50f1`
 
 ## Features
 
@@ -25,7 +25,7 @@ SHA-256: `fedc39fd7cf175841d17b25071be5bbc08ae06328209b3636fdb72b2bdad6e55`
 - “Panel background” setting for “Picture by hour”: the dark background under the text is off by default and can be brought back with a slider up to 100%
 - 18 weather sources and an Auto mode: 9 work without a key, 9 need your own key
 - Widgets in 10 sizes and 10 looks; forecast by days, by hours or every 3 hours; the clock, the city name and the divider line can be hidden
-- 38 fonts for the clock and the text, your own TTF or OTF file, 6 weather icon sets, colors and backgrounds
+- 54 fonts for the clock and the text, your own TTF or OTF file, 6 weather icon sets, colors and backgrounds
 - Your own app on a tap on the clock, the weather or the date
 - Live wallpapers with sun, moon phases, stars, clouds, rain, snow, storm, fog and frost; every effect has its own settings
 - Wallpapers from the internet: picture of the day or random (Wikimedia Commons, NASA, Openverse; Pexels and Unsplash with your key)
