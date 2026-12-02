@@ -14,9 +14,9 @@
 
 ## Скачать
 
-**Версия 7.0.** [MyNepogoda-7.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Все выпуски](https://github.com/drugoj00/nepogoda/releases)
+**Версия 8.0.** [MyNepogoda-8.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Все выпуски](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `b2508042346937851b121746990acca5e4cf9e9331f0933ff7181afe6aa6314e`
+SHA-256: `fedc39fd7cf175841d17b25071be5bbc08ae06328209b3636fdb72b2bdad6e55`
 
 ## Возможности
 
