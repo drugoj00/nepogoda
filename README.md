@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 12.0.** [MyNepogoda-12.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 13.0.** [MyNepogoda-13.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `c0f0cc2db36e1f01ee0244f53cf7fd24c786b156e15ab57eb4288eb410a35cbc`
+SHA-256: `c3a8f8fba117ecafd05429d82bb2af10668b3c084ef1ebefb401482b2635d006`
 
 ## Features
 
@@ -24,6 +24,7 @@ SHA-256: `c0f0cc2db36e1f01ee0244f53cf7fd24c786b156e15ab57eb4288eb410a35cbc`
 - “Picture by hour”: scroll the forecast hours with a finger or the TV remote and the whole picture moves to that time (sky, sun, moon and stars, clouds, rain and snow, clock, date, readings); below are sunrise, sunset, the moon and the list of all days
 - “Panel background” setting for “Picture by hour”: the dark background under the text is off by default and can be brought back with a slider up to 100%
 - 19 weather sources and an Auto mode: 9 work without a key, 10 need your own key
+- Place by GPS and network: while the city field is empty the forecast follows you (the “Location” permission is asked once; without it the place is detected by IP address)
 - Widgets in 10 sizes and 10 looks; forecast by days, by hours or every 3 hours; the clock, the city name and the divider line can be hidden
 - 54 fonts for the clock and the text, your own TTF or OTF file, 6 weather icon sets, colors and backgrounds
 - Your own app on a tap on the clock, the weather or the date
@@ -53,7 +54,7 @@ Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font 
 
 ## What is sent to the internet
 
-Weather and wallpapers come from the services listed above. They receive the place you ask about and your IP address. If no city is set, the place is detected by IP address (ipwho.is, ipapi.co or geojs.io). Once a day the app asks GitHub whether a new version is out (this can be turned off). Camera permission: it is needed only for the “Camera instead of the background” item, which is off by default; the permission is asked when you turn it on, and camera frames are not saved or sent anywhere.
+Weather and wallpapers come from the services listed above. They receive the place you ask about and your IP address. If no city is set, the place is detected by GPS and network when the “Location” permission is given (the coordinates go to the weather service and, to get the place name, to OpenStreetMap Nominatim or BigDataCloud), otherwise by IP address (ipwho.is, ipapi.co or geojs.io). The “Location” permission is optional: it is asked once at the first start and by the button in settings. Once a day the app asks GitHub whether a new version is out (this can be turned off). Camera permission: it is needed only for the “Camera instead of the background” item, which is off by default; the permission is asked when you turn it on, and camera frames are not saved or sent anywhere.
 
 ## News and help
 
