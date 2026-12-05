@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 13.0.** [MyNepogoda-13.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 14.0.** [MyNepogoda-14.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `c3a8f8fba117ecafd05429d82bb2af10668b3c084ef1ebefb401482b2635d006`
+SHA-256: `06b8918eba88221413a77e1d1edbca1b59b187e1f5b58c01bcbfe36640b2a3fc`
 
 ## Features
 
@@ -25,6 +25,8 @@ SHA-256: `c3a8f8fba117ecafd05429d82bb2af10668b3c084ef1ebefb401482b2635d006`
 - “Panel background” setting for “Picture by hour”: the dark background under the text is off by default and can be brought back with a slider up to 100%
 - 19 weather sources and an Auto mode: 9 work without a key, 10 need your own key
 - Place by GPS and network: while the city field is empty the forecast follows you (the “Location” permission is asked once; without it the place is detected by IP address)
+- “My places” tab: favorite places with your own names, switched from the forecast in one tap
+- Forecast text size 100, 115, 130 or 150 % (buttons and the interface do not change)
 - Widgets in 10 sizes and 10 looks; forecast by days, by hours or every 3 hours; the clock, the city name and the divider line can be hidden
 - 54 fonts for the clock and the text, your own TTF or OTF file, 6 weather icon sets, colors and backgrounds
 - Your own app on a tap on the clock, the weather or the date
