@@ -14,9 +14,9 @@
 
 ## Скачать
 
-**Версия 11.0.** [MyNepogoda-11.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Все выпуски](https://github.com/drugoj00/nepogoda/releases)
+**Версия 12.0.** [MyNepogoda-12.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Все выпуски](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `83be81f2d8e20e9553086410b9da6a9f0745b0c92b32f3db418995b0c3032596`
+SHA-256: `c0f0cc2db36e1f01ee0244f53cf7fd24c786b156e15ab57eb4288eb410a35cbc`
 
 ## Возможности
 
