@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 14.0.** [MyNepogoda-14.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 15.0.** [MyNepogoda-15.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `06b8918eba88221413a77e1d1edbca1b59b187e1f5b58c01bcbfe36640b2a3fc`
+SHA-256: `f19487597003b6b600529f90029365c806e32455e40dd625a51171585091761d`
 
 ## Features
 
@@ -27,19 +27,26 @@ SHA-256: `06b8918eba88221413a77e1d1edbca1b59b187e1f5b58c01bcbfe36640b2a3fc`
 - Place by GPS and network: while the city field is empty the forecast follows you (the “Location” permission is asked once; without it the place is detected by IP address)
 - “My places” tab: favorite places with your own names, switched from the forecast in one tap
 - Forecast text size 100, 115, 130 or 150 % (buttons and the interface do not change)
-- Widgets in 10 sizes and 10 looks; forecast by days, by hours or every 3 hours; the clock, the city name and the divider line can be hidden
+- Widgets in 10 sizes and 10 looks; forecast by days, by hours or every 3 hours; the clock, the city name and the divider line can be hidden; wind direction, last update time and your own color (palette and color code)
 - 54 fonts for the clock and the text, your own TTF or OTF file, 6 weather icon sets, colors and backgrounds
-- Your own app on a tap on the clock, the weather or the date
+- A tap on the clock, the weather or the date makes the widget start your own app, refresh the forecast or switch the layout
 - Live wallpapers with sun, moon phases, stars, clouds, rain, snow, storm, fog and frost; every effect has its own settings
 - Wallpapers from the internet: picture of the day or random (Wikimedia Commons, NASA, Openverse; Pexels and Unsplash with your key)
 - Weather in the notification bar with the temperature on the icon
-- Update interval from 15 minutes to 12 hours or manual
+- Update interval from 15 minutes to 12 hours, on app launch or manual
 - Update from the app: it checks for a new version once a day (can be turned off)
 - Settings to a file and back
 - Your own background from photos or from a file; the phone wallpaper (Android 12 and below)
 - The wallpaper picture moves when swiping home screens: you set how far and how smoothly
 - “Custom color” wallpaper mode; limit for the weather animation time (after it the picture freezes or the effects are removed) and a “Battery use” setting
 - Camera instead of the background photo and a 3D tilt of the background on the live wallpaper: both are off by default; these items are not shown on a TV or TV box
+- Slideshow from your own photo folder (no limit on the number of photos), changes by timer or with a double tap
+- Forecast model choice (ECMWF, ICON, GFS or best) and a view of up to 14 days; in “Picture by hour” time can be scrubbed smoothly with a finger
+- Night clock with weather (format, brightness and color to choose), also usable as a system screensaver for TV and tablet
+- Extra readings, off by default: air quality, day records for 10 years, magnetic storms and aurora, earthquakes and tropical cyclones near your place
+- Notifications about rain or snow starting soon and about a sudden pressure jump (off by default)
+- Clouds and precipitation in the background scene come from the forecast for the chosen hour; seasonal interface colors (off by default)
+- Shake the phone: next background photo, refresh the forecast or next place (off by default; phones and tablets only)
 - Works with touch and with a TV remote (the keyboard opens only on OK); dark and light theme, 5 main colors
 
 ## Screenshots
@@ -50,13 +57,13 @@ SHA-256: `06b8918eba88221413a77e1d1edbca1b59b187e1f5b58c01bcbfe36640b2a3fc`
 
 ## Requirements
 
-Android 6.0 or newer. In version 5.0 “Picture by hour” and the “Panel background” setting were checked on an Android 17 emulator and with a remote on an Android 7.1 TV emulator (the last fix of the current hour was not re-checked on TV). The camera background was checked on an Android 17 emulator and, in a preliminary build, on a Samsung phone with Android 15 (the camera picture itself and the tilt movement were not checked there by eye). The released file was not checked on a real phone or TV box. Android 6 was not checked. Widgets on TV were not tested.
+Android 6.0 or newer. Version 15.0 was checked on Samsung phones (Android 10 and Android 15), with a remote on set-top boxes with Android 12, and on emulators of Android 17 and an Android 7.1 TV. Not checked: a real mouse, a tablet, Android 6, widgets on the home screen of a real phone (only on an emulator), and real events for the warnings (a magnetic storm and aurora, rain starting, a pressure jump).
 
 Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font License and Apache 2.0.
 
 ## What is sent to the internet
 
-Weather and wallpapers come from the services listed above. They receive the place you ask about and your IP address. If no city is set, the place is detected by GPS and network when the “Location” permission is given (the coordinates go to the weather service and, to get the place name, to OpenStreetMap Nominatim or BigDataCloud), otherwise by IP address (ipwho.is, ipapi.co or geojs.io). The “Location” permission is optional: it is asked once at the first start and by the button in settings. Once a day the app asks GitHub whether a new version is out (this can be turned off). Camera permission: it is needed only for the “Camera instead of the background” item, which is off by default; the permission is asked when you turn it on, and camera frames are not saved or sent anywhere.
+Weather and wallpapers come from the services listed above. They receive the place you ask about and your IP address. If no city is set, the place is detected by GPS and network when the “Location” permission is given (the coordinates go to the weather service and, to get the place name, to OpenStreetMap Nominatim or BigDataCloud), otherwise by IP address (ipwho.is, ipapi.co or geojs.io). The “Location” permission is optional: it is asked once at the first start and by the button in settings. Once a day the app asks GitHub whether a new version is out (this can be turned off); it also contacts GitHub when the “My places” tab is opened. Extra readings are requested only when they are turned on: air quality and weather history from Open-Meteo, magnetic storms from NOAA SWPC, earthquakes from USGS, tropical cyclones from GDACS (they receive the place and your IP address). Camera permission: it is needed only for the “Camera instead of the background” item, which is off by default; the permission is asked when you turn it on, and camera frames are not saved or sent anywhere.
 
 ## News and help
 
