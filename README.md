@@ -16,7 +16,7 @@
 
 **Version 19.0.** [MyNepogoda-19.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `654f163fa03d6450be2811a138cd2e3ad80ed698b760e9db5a0dc2d1a3718b6c`
+SHA-256: `2a1eac70ebd4603374be5d660f6143fc199099737e3589c89a29a74d30f74f4b`
 
 ## Features
 
@@ -34,7 +34,7 @@ SHA-256: `654f163fa03d6450be2811a138cd2e3ad80ed698b760e9db5a0dc2d1a3718b6c`
 - A tap on the clock, the date, the temperature and icon, the place, the wind, the details line or the daily forecast makes the widget start your own app, open the forecast, refresh it or switch the layout
 - Live wallpapers with sun, moon phases, stars, clouds, rain, snow, storm, fog and frost; every effect has its own settings
 - Add-ons installed from the app: precipitation map, globe and Constructor (your own weather screen built from blocks, usable as a live wallpaper)
-- Fishing: bite forecast from pressure, moon, wind and clouds, 30 fish with bait and seasons, tackle; optional bite bar and pressure arrow on the widget, and a bite line on the live wallpaper
+- Fishing module (installed from the app): bite forecast, fish, rods and venomous fish; with it, a bite bar on the widget and a bite line on the live wallpaper
 - Wallpapers from the internet: picture of the day or random (Wikimedia Commons, NASA, Openverse; Pexels and Unsplash with your key)
 - Weather in the notification bar with the temperature on the icon
 - Update interval from 15 minutes to 12 hours, on app launch or manual
