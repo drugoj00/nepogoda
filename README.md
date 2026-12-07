@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 17.0.** [MyNepogoda-17.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 18.0.** [MyNepogoda-18.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `5e113a19c952d7cc6d69ea29481005b2a425c22606697030860e531e5da815b1`
+SHA-256: `900ffe21ca24f3449f2ea88369f683db8605f3a7bf1a32f434dcee8f92ec42fd`
 
 ## Features
 
@@ -25,6 +25,8 @@ SHA-256: `5e113a19c952d7cc6d69ea29481005b2a425c22606697030860e531e5da815b1`
 - “Panel background” setting for “Picture by hour”: the dark background under the text is off by default and can be brought back with a slider up to 100%
 - 19 weather sources and an Auto mode: 9 work without a key, 10 need your own key
 - Place by GPS and network: while the city field is empty the forecast follows you (the “Location” permission is asked once; without it the place is detected by IP address)
+- Swipe down with a finger or a mouse to refresh the forecast
+- Text on the picture in live wallpaper and screensaver: clock, city, temperature, wind, pressure; large, medium or small
 - “My places” tab: favorite places with your own names, switched from the forecast in one tap
 - Forecast text size 100, 115, 130 or 150 % (buttons and the interface do not change)
 - Widgets in 10 sizes and 10 looks; forecast by days, by hours or every 3 hours; the clock, the city name and the divider line can be hidden; wind direction, last update time and your own color (palette and color code)
@@ -57,7 +59,7 @@ SHA-256: `5e113a19c952d7cc6d69ea29481005b2a425c22606697030860e531e5da815b1`
 
 ## Requirements
 
-Android 6.0 or newer. Version 17.0 was checked on emulators: Android 17 (screens of the sizes of two Samsung phones), Android TV 7.1, Android TV 6 (start and remote control); on a Pixel 3 it was installed over 16.0. Not checked: Android TV newer than 7.1 (version 17.0), a real Honor tablet, split screen, widgets on the home screen, live wallpaper, notifications, the new look in Ukrainian and English, services that need your own key.
+Android 6.0 or newer. Version 18.0 was checked on a Samsung Galaxy A14, an Android TV box and emulators with Android 17 and Android TV 6 (start). Not checked: Android 7 to 9, the remote control with the new features, the new clouds and text in live wallpaper and screensaver, services that need your own key.
 
 Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font License and Apache 2.0.
 
