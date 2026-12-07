@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 18.0.** [MyNepogoda-18.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 19.0.** [MyNepogoda-19.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `900ffe21ca24f3449f2ea88369f683db8605f3a7bf1a32f434dcee8f92ec42fd`
+SHA-256: `b40efab6c60d7f4cabb4c55ef588ccc7cf488e4c6bc1ab2abd5ec5078b0eec8e`
 
 ## Features
 
@@ -33,6 +33,7 @@ SHA-256: `900ffe21ca24f3449f2ea88369f683db8605f3a7bf1a32f434dcee8f92ec42fd`
 - 54 fonts for the clock and the text, your own TTF or OTF file, 6 weather icon sets, colors and backgrounds
 - A tap on the clock, the date, the temperature and icon, the place, the wind, the details line or the daily forecast makes the widget start your own app, open the forecast, refresh it or switch the layout
 - Live wallpapers with sun, moon phases, stars, clouds, rain, snow, storm, fog and frost; every effect has its own settings
+- Add-ons installed from the app: precipitation map, globe and Constructor (your own weather screen built from blocks, usable as a live wallpaper)
 - Wallpapers from the internet: picture of the day or random (Wikimedia Commons, NASA, Openverse; Pexels and Unsplash with your key)
 - Weather in the notification bar with the temperature on the icon
 - Update interval from 15 minutes to 12 hours, on app launch or manual
@@ -59,7 +60,7 @@ SHA-256: `900ffe21ca24f3449f2ea88369f683db8605f3a7bf1a32f434dcee8f92ec42fd`
 
 ## Requirements
 
-Android 6.0 or newer. Version 18.0 was checked on a Samsung Galaxy A14, an Android TV box and emulators with Android 17 and Android TV 6 (start). Not checked: Android 7 to 9, the remote control with the new features, the new clouds and text in live wallpaper and screensaver, services that need your own key.
+Android 6.0 or newer. Version 19.0 was checked on a Samsung Galaxy A14, an Android TV box and emulators with Android 17 and Android TV 6 (start). Not checked: a real phone with Android 17, Android 7 to 9, sharing and loading from a file in the Constructor, the Constructor with a remote control, services that need your own key.
 
 Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font License and Apache 2.0.
 
