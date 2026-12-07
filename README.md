@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 16.0.** [MyNepogoda-16.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 17.0.** [MyNepogoda-17.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `3c74d9b4494cf3c4cefce44cd34f02724b76dfdbe0478a077bbff1b72b80fec1`
+SHA-256: `5e113a19c952d7cc6d69ea29481005b2a425c22606697030860e531e5da815b1`
 
 ## Features
 
@@ -57,7 +57,7 @@ SHA-256: `3c74d9b4494cf3c4cefce44cd34f02724b76dfdbe0478a077bbff1b72b80fec1`
 
 ## Requirements
 
-Android 6.0 or newer. Version 16.0 was checked on a Samsung phone with Android 15 (the widget on its home screen and taps on it) and on an emulator of Android 17; on a set-top box with Android 12 only installation and the forecast screen were checked. Not checked: a real mouse, a tablet, Android 6, services that need your own key, and real events for the warnings.
+Android 6.0 or newer. Version 17.0 was checked on emulators: Android 17 (screens of the sizes of two Samsung phones), Android TV 7.1, Android TV 6 (start and remote control); on a Pixel 3 it was installed over 16.0. Not checked: Android TV newer than 7.1 (version 17.0), a real Honor tablet, split screen, widgets on the home screen, live wallpaper, notifications, the new look in Ukrainian and English, services that need your own key.
 
 Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font License and Apache 2.0.
 

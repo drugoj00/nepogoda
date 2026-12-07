@@ -14,9 +14,9 @@
 
 ## Завантажити
 
-**Версія 16.0.** [MyNepogoda-16.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Усі випуски](https://github.com/drugoj00/nepogoda/releases)
+**Версія 17.0.** [MyNepogoda-17.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Усі випуски](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `3c74d9b4494cf3c4cefce44cd34f02724b76dfdbe0478a077bbff1b72b80fec1`
+SHA-256: `5e113a19c952d7cc6d69ea29481005b2a425c22606697030860e531e5da815b1`
 
 ## Можливості
 
@@ -57,7 +57,7 @@ SHA-256: `3c74d9b4494cf3c4cefce44cd34f02724b76dfdbe0478a077bbff1b72b80fec1`
 
 ## Вимоги
 
-Android 6.0 і новіший. Версію 16.0 перевірено на телефоні Samsung з Android 15 (віджет на робочому столі та натискання по ньому) і на емуляторі Android 17; на приставці з Android 12 лише встановлення й екран прогнозу. Не перевірялися: справжня миша, планшет, Android 6, служби погоди з вашим ключем та справжні події для попереджень.
+Android 6.0 і новіший. Версію 17.0 перевірено на емуляторах: Android 17 (екрани розмірів двох телефонів Samsung), Android TV 7.1, Android TV 6 (запуск і пульт); на Pixel 3 встановлено поверх 16.0. Не перевірялися: приставки новіші за Android 7.1, справжній планшет Honor, розділений екран, віджети на робочому столі, живі шпалери, сповіщення, новий вигляд українською та англійською, служби погоди з вашим ключем.
 
 Вбудовані фото: Wikimedia Commons, CC0 та суспільне надбання. Шрифти: SIL Open Font License та Apache 2.0.
 
