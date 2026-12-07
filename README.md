@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 15.0.** [MyNepogoda-15.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 16.0.** [MyNepogoda-16.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `2f9da11cb16ffebf46c1dc325f49e862ad5ce55a42052e3e603ddeda976b70cf`
+SHA-256: `3c74d9b4494cf3c4cefce44cd34f02724b76dfdbe0478a077bbff1b72b80fec1`
 
 ## Features
 
@@ -29,7 +29,7 @@ SHA-256: `2f9da11cb16ffebf46c1dc325f49e862ad5ce55a42052e3e603ddeda976b70cf`
 - Forecast text size 100, 115, 130 or 150 % (buttons and the interface do not change)
 - Widgets in 10 sizes and 10 looks; forecast by days, by hours or every 3 hours; the clock, the city name and the divider line can be hidden; wind direction, last update time and your own color (palette and color code)
 - 54 fonts for the clock and the text, your own TTF or OTF file, 6 weather icon sets, colors and backgrounds
-- A tap on the clock, the weather or the date makes the widget start your own app, refresh the forecast or switch the layout
+- A tap on the clock, the date, the temperature and icon, the place, the wind, the details line or the daily forecast makes the widget start your own app, open the forecast, refresh it or switch the layout
 - Live wallpapers with sun, moon phases, stars, clouds, rain, snow, storm, fog and frost; every effect has its own settings
 - Wallpapers from the internet: picture of the day or random (Wikimedia Commons, NASA, Openverse; Pexels and Unsplash with your key)
 - Weather in the notification bar with the temperature on the icon
@@ -57,13 +57,13 @@ SHA-256: `2f9da11cb16ffebf46c1dc325f49e862ad5ce55a42052e3e603ddeda976b70cf`
 
 ## Requirements
 
-Android 6.0 or newer. Version 15.0 was checked on Samsung phones (Android 10 and Android 15), with a remote on set-top boxes with Android 12, and on emulators of Android 17 and an Android 7.1 TV. Not checked: a real mouse, a tablet, Android 6, widgets on the home screen of a real phone (only on an emulator), and real events for the warnings (a magnetic storm and aurora, rain starting, a pressure jump).
+Android 6.0 or newer. Version 16.0 was checked on a Samsung phone with Android 15 (the widget on its home screen and taps on it) and on an emulator of Android 17; on a set-top box with Android 12 only installation and the forecast screen were checked. Not checked: a real mouse, a tablet, Android 6, services that need your own key, and real events for the warnings.
 
 Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font License and Apache 2.0.
 
 ## What is sent to the internet
 
-Weather and wallpapers come from the services listed above. They receive the place you ask about and your IP address. If no city is set, the place is detected by GPS and network when the “Location” permission is given (the coordinates go to the weather service and, to get the place name, to OpenStreetMap Nominatim or BigDataCloud), otherwise by IP address (ipwho.is, ipapi.co or geojs.io). The “Location” permission is optional: it is asked once at the first start and by the button in settings. Once a day the app asks GitHub whether a new version is out (this can be turned off); it also contacts GitHub when the “My places” tab is opened. Extra readings are requested only when they are turned on: air quality and weather history from Open-Meteo, magnetic storms from NOAA SWPC, earthquakes from USGS, tropical cyclones from GDACS (they receive the place and your IP address). Camera permission: it is needed only for the “Camera instead of the background” item, which is off by default; the permission is asked when you turn it on, and camera frames are not saved or sent anywhere.
+Weather and wallpapers come from the services listed above. They receive the place you ask about and your IP address. If no city is set, the place is detected by GPS and network when the “Location” permission is given (the coordinates go to the weather service and, to get the place name, to OpenStreetMap Nominatim or BigDataCloud), otherwise by IP address (ipwho.is, ipapi.co or geojs.io). The “Location” permission is optional: it is asked once at the first start and by the button in settings. Once a day the app asks GitHub whether a new version is out (this can be turned off); it also contacts GitHub when the “My places” tab is opened. Extra readings are requested only when they are turned on: air quality and weather history from Open-Meteo, magnetic storms from NOAA SWPC, earthquakes from USGS, tropical cyclones from GDACS (they receive the place and your IP address). If the chosen weather service gives no UV index or wind direction, they are requested from Open-Meteo. Camera permission: it is needed only for the “Camera instead of the background” item, which is off by default; the permission is asked when you turn it on, and camera frames are not saved or sent anywhere.
 
 ## News and help
 
