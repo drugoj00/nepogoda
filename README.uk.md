@@ -16,7 +16,7 @@
 
 **Версія 19.0.** [MyNepogoda-19.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Усі випуски](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `31a194cf2e08335d46f5930a602a0b0b9cb8fcd20df2f1eb99881697f23527a6`
+SHA-256: `96f258652de50b91cfb1da56c41e5a4a7b1ffd9acaa0186e0734b6cc8e6a7d9c`
 
 ## Можливості
 
