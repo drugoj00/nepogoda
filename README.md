@@ -16,7 +16,7 @@
 
 **Version 19.0.** [MyNepogoda-19.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `b40efab6c60d7f4cabb4c55ef588ccc7cf488e4c6bc1ab2abd5ec5078b0eec8e`
+SHA-256: `871e96e0c9bede923022df0c1b9671c7bc37a142d661289828ba2647a97c672b`
 
 ## Features
 
@@ -41,7 +41,7 @@ SHA-256: `b40efab6c60d7f4cabb4c55ef588ccc7cf488e4c6bc1ab2abd5ec5078b0eec8e`
 - Settings to a file and back
 - Your own background from photos or from a file; the phone wallpaper (Android 12 and below)
 - The wallpaper picture moves when swiping home screens: you set how far and how smoothly
-- “Custom color” wallpaper mode; limit for the weather animation time (after it the picture freezes or the effects are removed) and a “Battery use” setting
+- “Custom color” wallpaper mode; limit for the weather animation time (30 seconds by default on phones) (after it the picture freezes or the effects are removed) and a “Battery use” setting
 - Camera instead of the background photo and a 3D tilt of the background on the live wallpaper: both are off by default; these items are not shown on a TV or TV box
 - Slideshow from your own photo folder (no limit on the number of photos), changes by timer or with a double tap
 - Forecast model choice (ECMWF, ICON, GFS or best) and a view of up to 14 days; in “Picture by hour” time can be scrubbed smoothly with a finger
