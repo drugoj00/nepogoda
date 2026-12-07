@@ -16,7 +16,7 @@
 
 **Version 19.0.** [MyNepogoda-19.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `2a1eac70ebd4603374be5d660f6143fc199099737e3589c89a29a74d30f74f4b`
+SHA-256: `31a194cf2e08335d46f5930a602a0b0b9cb8fcd20df2f1eb99881697f23527a6`
 
 ## Features
 
@@ -34,7 +34,7 @@ SHA-256: `2a1eac70ebd4603374be5d660f6143fc199099737e3589c89a29a74d30f74f4b`
 - A tap on the clock, the date, the temperature and icon, the place, the wind, the details line or the daily forecast makes the widget start your own app, open the forecast, refresh it or switch the layout
 - Live wallpapers with sun, moon phases, stars, clouds, rain, snow, storm, fog and frost; every effect has its own settings
 - Add-ons installed from the app: precipitation map, globe and Constructor (your own weather screen built from blocks, usable as a live wallpaper)
-- Fishing module (installed from the app): bite forecast, fish, rods and venomous fish; with it, a bite bar on the widget and a bite line on the live wallpaper
+- Fishing module (installed from the app): bite forecast, fish, rods and venomous fish
 - Wallpapers from the internet: picture of the day or random (Wikimedia Commons, NASA, Openverse; Pexels and Unsplash with your key)
 - Weather in the notification bar with the temperature on the icon
 - Update interval from 15 minutes to 12 hours, on app launch or manual
@@ -61,7 +61,7 @@ SHA-256: `2a1eac70ebd4603374be5d660f6143fc199099737e3589c89a29a74d30f74f4b`
 
 ## Requirements
 
-Android 6.0 or newer. Version 19.0 was checked on a Samsung Galaxy S9 and A14, an Android TV box and an emulator with Android 17. Not checked: a real phone with Android 17, Android 6 to 9 with the Fishing screen, the bite bar on the widget of a real phone, sharing and loading from a file in the Constructor, services that need your own key.
+Android 6.0 or newer. Version 19.0 was checked on a Samsung Galaxy S9 and A14, an Android TV box and an emulator with Android 17. Not checked: a real phone with Android 17, Android 7 to 9, sharing and loading from a file in the Constructor, services that need your own key.
 
 Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font License and Apache 2.0.
 
