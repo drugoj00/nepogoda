@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 20.0.** [MyNepogoda-20.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 21.0.** [MyNepogoda-21.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `33028a1f1eab94911fcf9e8a3aa388a75729e44d061ed4163aa74e79234c565d`
+SHA-256: `1e73bbd20da60629c764bc2f9b5ed918f84585dd65955f67289419a982528d7c`
 
 ## Features
 
@@ -35,6 +35,8 @@ SHA-256: `33028a1f1eab94911fcf9e8a3aa388a75729e44d061ed4163aa74e79234c565d`
 - Live wallpapers with sun, moon phases, stars, clouds, rain, snow, storm, fog and frost; every effect has its own settings
 - Add-ons installed from the app: precipitation map, globe and Constructor (your own weather screen built from blocks, usable as a live wallpaper)
 - Fishing module (installed from the app): bite forecast, fish, rods and venomous fish
+- TV desktop module (installed from the app): the Home button on the TV opens the Picture by hours, Back shows the list of apps
+- TV screensaver module: the TV screensaver opens the Picture by hours
 - Wallpapers from the internet: picture of the day or random (Wikimedia Commons, NASA, Openverse; Pexels and Unsplash with your key)
 - Weather in the notification bar with the temperature on the icon
 - Update interval from 15 minutes to 12 hours, on app launch or manual
@@ -61,7 +63,7 @@ SHA-256: `33028a1f1eab94911fcf9e8a3aa388a75729e44d061ed4163aa74e79234c565d`
 
 ## Requirements
 
-Android 6.0 or newer. Version 20.0 was checked on a Samsung Galaxy S9 and A14, an Android TV box and an emulator with Android 17. Not checked: a real phone with Android 17, Android 7 to 9, sharing and loading from a file in the Constructor, services that need your own key.
+Android 6.0 or newer. Version 21.0 was checked on a Samsung Galaxy S9 and A14, an Android TV box and an emulator with Android 17. Not checked: a real phone with Android 17, Android 7 to 9, sharing and loading from a file in the Constructor, services that need your own key.
 
 Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font License and Apache 2.0.
 
