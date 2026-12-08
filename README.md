@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 22.0.** [MyNepogoda-22.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 23.0.** [MyNepogoda-23.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `8bbc2622ae97a6d793cdd798dee97e3f995db41b776197145db6699bc713a277`
+SHA-256: `4e58d8c7727b092e1e4b9954b9e92d75e28d9e4450c0334ba69d6f212f6d36a1`
 
 ## Features
 
@@ -38,6 +38,7 @@ SHA-256: `8bbc2622ae97a6d793cdd798dee97e3f995db41b776197145db6699bc713a277`
 - TV desktop module (installed from the app): the Home button on the TV opens the Picture by hours, Back shows the list of apps
 - TV screensaver module: the TV screensaver opens the Picture by hours
 - Screensaver sound module: a calm melody or your own file with its own volume while the Picture by hours or the screensaver is on screen
+- Captions on the wallpaper can be moved anywhere; with the Fishing module the widget shows a bite bar under each day and a pressure arrow
 - Wallpapers from the internet: picture of the day or random (Wikimedia Commons, NASA, Openverse; Pexels and Unsplash with your key)
 - Weather in the notification bar with the temperature on the icon
 - Update interval from 15 minutes to 12 hours, on app launch or manual
@@ -64,7 +65,7 @@ SHA-256: `8bbc2622ae97a6d793cdd798dee97e3f995db41b776197145db6699bc713a277`
 
 ## Requirements
 
-Android 6.0 or newer. Version 22.0 was checked on a Samsung Galaxy S9 and A14, an Android TV box and an emulator with Android 17. Not checked: a real phone with Android 17, Android 7 to 9, sharing and loading from a file in the Constructor, services that need your own key.
+Android 6.0 or newer. Version 23.0 was checked on a Samsung Galaxy S9 and A14, an Android TV box and an emulator with Android 17. Not checked: a real phone with Android 17, Android 7 to 9, sharing and loading from a file in the Constructor, services that need your own key.
 
 Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font License and Apache 2.0.
 
