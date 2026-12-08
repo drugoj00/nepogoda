@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 19.0.** [MyNepogoda-19.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 20.0.** [MyNepogoda-20.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `96f258652de50b91cfb1da56c41e5a4a7b1ffd9acaa0186e0734b6cc8e6a7d9c`
+SHA-256: `33028a1f1eab94911fcf9e8a3aa388a75729e44d061ed4163aa74e79234c565d`
 
 ## Features
 
@@ -61,7 +61,7 @@ SHA-256: `96f258652de50b91cfb1da56c41e5a4a7b1ffd9acaa0186e0734b6cc8e6a7d9c`
 
 ## Requirements
 
-Android 6.0 or newer. Version 19.0 was checked on a Samsung Galaxy S9 and A14, an Android TV box and an emulator with Android 17. Not checked: a real phone with Android 17, Android 7 to 9, sharing and loading from a file in the Constructor, services that need your own key.
+Android 6.0 or newer. Version 20.0 was checked on a Samsung Galaxy S9 and A14, an Android TV box and an emulator with Android 17. Not checked: a real phone with Android 17, Android 7 to 9, sharing and loading from a file in the Constructor, services that need your own key.
 
 Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font License and Apache 2.0.
 

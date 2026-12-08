@@ -14,9 +14,9 @@
 
 ## Скачать
 
-**Версия 19.0.** [MyNepogoda-19.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Все выпуски](https://github.com/drugoj00/nepogoda/releases)
+**Версия 20.0.** [MyNepogoda-20.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Все выпуски](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `96f258652de50b91cfb1da56c41e5a4a7b1ffd9acaa0186e0734b6cc8e6a7d9c`
+SHA-256: `33028a1f1eab94911fcf9e8a3aa388a75729e44d061ed4163aa74e79234c565d`
 
 ## Возможности
 
@@ -61,7 +61,7 @@ SHA-256: `96f258652de50b91cfb1da56c41e5a4a7b1ffd9acaa0186e0734b6cc8e6a7d9c`
 
 ## Требования
 
-Android 6.0 и новее. Версия 19.0 проверена на Samsung Galaxy S9 и A14, ТВ-приставке и эмуляторе Android 17. Не проверялись: настоящий телефон на Android 17, Android 7-9, «Поделиться» и «Добавить из файла» в Конструкторе, службы погоды с вашим ключом.
+Android 6.0 и новее. Версия 20.0 проверена на Samsung Galaxy S9 и A14, ТВ-приставке и эмуляторе Android 17. Не проверялись: настоящий телефон на Android 17, Android 7-9, «Поделиться» и «Добавить из файла» в Конструкторе, службы погоды с вашим ключом.
 
 Встроенные фото: Wikimedia Commons, CC0 и общественное достояние. Шрифты: SIL Open Font License и Apache 2.0.
 
