@@ -16,7 +16,7 @@
 
 **Версия 25.0.** [MyNepogoda-25.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Все выпуски](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `9111f7782b09162b6ad98adb395ee76602bbd755972626c233581e07e409d7e3`
+SHA-256: `32e96b330c29726259adb124c7c655e250eec314ff3a57466355f74cb0f8cc76`
 
 ## Возможности
 
