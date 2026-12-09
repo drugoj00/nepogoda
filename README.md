@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 24.0.** [MyNepogoda-24.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 25.0.** [MyNepogoda-25.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `c013fb47d69a2be2137fe29e96c1666cb11efb202f612b401c05539d97feee54`
+SHA-256: `998f465f81921c5032c3c65cb37ecb87f73ab8726489c65771e0ae4cb1d4f7b8`
 
 ## Features
 
@@ -49,7 +49,7 @@ SHA-256: `c013fb47d69a2be2137fe29e96c1666cb11efb202f612b401c05539d97feee54`
 - “Custom color” wallpaper mode; limit for the weather animation time (30 seconds by default on phones) (after it the picture freezes or the effects are removed) and a “Battery use” setting
 - Camera instead of the background photo and a 3D tilt of the background on the live wallpaper: both are off by default; these items are not shown on a TV or TV box
 - Slideshow from your own photo folder (no limit on the number of photos), changes by timer or with a double tap
-- Forecast model choice (ECMWF, ICON, GFS or best) and a view of up to 14 days; in “Picture by hour” time can be scrubbed smoothly with a finger
+- Forecast model choice (ECMWF, ICON, GFS, Met Office or best) and a view of up to 14 days; in “Picture by hour” time can be scrubbed smoothly with a finger
 - Night clock with weather (format, brightness and color to choose), also usable as a system screensaver for TV and tablet
 - Extra readings, off by default: air quality, day records for 10 years, magnetic storms and aurora, earthquakes and tropical cyclones near your place
 - Notifications about rain or snow starting soon and about a sudden pressure jump (off by default)
@@ -65,7 +65,7 @@ SHA-256: `c013fb47d69a2be2137fe29e96c1666cb11efb202f612b401c05539d97feee54`
 
 ## Requirements
 
-Android 6.0 or newer. Version 24.0 was checked on a Samsung Galaxy S9 and A14, an Android TV emulator and an emulator with Android 17. Not checked: a real phone with Android 17, Android 7 to 9, sharing and loading from a file in the Constructor, services that need your own key.
+Android 6.0 or newer. Version 25.0 was checked on an emulator with Android 15 only. Not checked: a real phone, a real widget on the home screen, a TV box, a mouse and a remote in the new field, the UK and EN texts, Android 7 to 9, sharing and loading from a file in the Constructor, services that need your own key.
 
 Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font License and Apache 2.0.
 
