@@ -14,9 +14,9 @@
 
 ## Завантажити
 
-**Версія 26.0.** [MyNepogoda-26.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Усі випуски](https://github.com/drugoj00/nepogoda/releases)
+**Версія 27.0.** [MyNepogoda-27.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Усі випуски](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `fa76f5991ea656fb4124fa21ead4b3e0461fce3978240fda34521abc697051eb`
+SHA-256: `aaeb44bc5b181a2c28dffbd2fc74107146be5cc4476d4462485dc11c117b7c21`
 
 ## Можливості
 
@@ -65,7 +65,7 @@ SHA-256: `fa76f5991ea656fb4124fa21ead4b3e0461fce3978240fda34521abc697051eb`
 
 ## Вимоги
 
-Android 6.0 і новіший. Версію 26.0 перевірено на Samsung Galaxy A14 (справжній телефон, справжній віджет на робочому столі) і емуляторі Android 7.1. Не перевірялися: перемикач «Будильник лише значком» на живому віджеті, приставка, сповіщення на A14, Android 6, власний шрифт, служби погоди з вашим ключем.
+Android 6.0 і новіший. Версію 27.0 перевірено на Samsung Galaxy A14 (справжній телефон, справжній віджет на робочому столі). Не перевірялися: відмова Яндекса зі справжнім ключем, значок служби погоди на вузькому віджеті, приставка, Android 6, власний шрифт, служби погоди з вашим ключем.
 
 Вбудовані фото: Wikimedia Commons, CC0 та суспільне надбання. Шрифти: SIL Open Font License та Apache 2.0.
 

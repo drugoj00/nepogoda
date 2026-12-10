@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 26.0.** [MyNepogoda-26.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 27.0.** [MyNepogoda-27.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `fa76f5991ea656fb4124fa21ead4b3e0461fce3978240fda34521abc697051eb`
+SHA-256: `aaeb44bc5b181a2c28dffbd2fc74107146be5cc4476d4462485dc11c117b7c21`
 
 ## Features
 
@@ -65,7 +65,7 @@ SHA-256: `fa76f5991ea656fb4124fa21ead4b3e0461fce3978240fda34521abc697051eb`
 
 ## Requirements
 
-Android 6.0 or newer. Version 26.0 was checked on a Samsung Galaxy A14 (real phone, real widget on the home screen) and an emulator with Android 7.1. Not checked: the alarm-as-icon switch on a live widget, a TV box, notifications on the A14, Android 6, a custom font, services that need your own key.
+Android 6.0 or newer. Version 27.0 was checked on a Samsung Galaxy A14 (real phone, real widget on the home screen). Not checked: a failure of Yandex with a real key, the weather source badge on a narrow widget, a TV box, Android 6, a custom font, services that need your own key.
 
 Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font License and Apache 2.0.
 
