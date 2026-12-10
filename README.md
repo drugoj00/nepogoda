@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 27.0.** [MyNepogoda-27.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 28.0.** [MyNepogoda-28.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `aaeb44bc5b181a2c28dffbd2fc74107146be5cc4476d4462485dc11c117b7c21`
+SHA-256: `32010819970d637575361da49b99572b4fbfc1700598c2cf1dee6107c86f92a2`
 
 ## Features
 
@@ -38,6 +38,7 @@ SHA-256: `aaeb44bc5b181a2c28dffbd2fc74107146be5cc4476d4462485dc11c117b7c21`
 - TV desktop module (installed from the app): the Home button on the TV opens the Picture by hours, Back shows the list of apps
 - TV screensaver module: the TV screensaver opens the Picture by hours
 - Screensaver sound module: a calm melody or your own file with its own volume while the Picture by hours or the screensaver is on screen
+- “Nepogoda - ADB” module (no icon): once gives the app access to the system alarm list (Wi-Fi debugging on Android 11 and newer, root, or two commands from a computer), so the widget can show the alarm on Xiaomi and HyperOS
 - Captions on the wallpaper can be moved anywhere; with the Fishing module the widget shows a bite bar under each day and a pressure arrow
 - Wallpapers from the internet: picture of the day or random (Wikimedia Commons, NASA, Openverse; Pexels and Unsplash with your key)
 - Weather in the notification bar with the temperature on the icon
@@ -65,7 +66,7 @@ SHA-256: `aaeb44bc5b181a2c28dffbd2fc74107146be5cc4476d4462485dc11c117b7c21`
 
 ## Requirements
 
-Android 6.0 or newer. Version 27.0 was checked on a Samsung Galaxy A14 (real phone, real widget on the home screen). Not checked: a failure of Yandex with a real key, the weather source badge on a narrow widget, a TV box, Android 6, a custom font, services that need your own key.
+Android 6.0 or newer. Version 28.0 was checked on a Samsung Galaxy A14 (real phone, real widget on the home screen). Not checked: the alarm on Xiaomi and HyperOS, the “Nepogoda - ADB” module on Xiaomi, with root and below Android 11, the clock with a custom font, a TV box, Android 6, services that need your own key.
 
 Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font License and Apache 2.0.
 
