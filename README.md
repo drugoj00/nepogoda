@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 25.0.** [MyNepogoda-25.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 26.0.** [MyNepogoda-26.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `984722e456464153c69a8dfa705b63c2e8dd3f2e5926a202a6b69d8595cf1199`
+SHA-256: `fa76f5991ea656fb4124fa21ead4b3e0461fce3978240fda34521abc697051eb`
 
 ## Features
 
@@ -65,7 +65,7 @@ SHA-256: `984722e456464153c69a8dfa705b63c2e8dd3f2e5926a202a6b69d8595cf1199`
 
 ## Requirements
 
-Android 6.0 or newer. Version 25.0 was checked on an emulator with Android 15 only. Not checked: a real phone, a real widget on the home screen, a TV box, a mouse and a remote in the new field, the UK and EN texts, Android 7 to 9, sharing and loading from a file in the Constructor, services that need your own key.
+Android 6.0 or newer. Version 26.0 was checked on a Samsung Galaxy A14 (real phone, real widget on the home screen) and an emulator with Android 7.1. Not checked: the alarm-as-icon switch on a live widget, a TV box, notifications on the A14, Android 6, a custom font, services that need your own key.
 
 Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font License and Apache 2.0.
 
