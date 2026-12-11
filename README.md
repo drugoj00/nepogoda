@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 30.0.** [MyNepogoda-30.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 31.0.** [MyNepogoda-31.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `98338cd95b73025e92780e73e3180b1afae8aca0d965caa091589f3b6f10ef0f`
+SHA-256: `3039fa41ddc26523955ec19324b22a8ee92fb9ae5a8e00f14fc888965f58fd8a`
 
 ## Features
 
@@ -43,6 +43,7 @@ SHA-256: `98338cd95b73025e92780e73e3180b1afae8aca0d965caa091589f3b6f10ef0f`
 - “Flip clock” module (no icon): a clock with a real digit flip, full screen and as a screensaver, with a screen guard against burn-in
 - “Watch” module (no icon): a flip clock and a weather icon on a Wear OS smartwatch; installs the watch app over Wi-Fi and sends the forecast to the watch (needs a Wear OS watch and Google services)
 - “Forecast chart” module (no icon): a 4x2 widget with a temperature line, an area of precipitation probability, weather icons and day or hour labels; a tap switches days and hours
+- “Channel widgets” module (no icon): a widget with cards of channels from other Android TV apps (what to watch next); needs a launcher with widgets; the permission to read channels is given by the “Nepogoda - ADB” module or by one command
 - Captions on the wallpaper can be moved anywhere; with the Fishing module the widget shows a bite bar under each day and a pressure arrow
 - Wallpapers from the internet: picture of the day or random (Wikimedia Commons, NASA, Openverse; Pexels and Unsplash with your key)
 - Weather in the notification bar with the temperature on the icon
@@ -70,7 +71,7 @@ SHA-256: `98338cd95b73025e92780e73e3180b1afae8aca0d965caa091589f3b6f10ef0f`
 
 ## Requirements
 
-Android 6.0 or newer. Version 30.0 was checked on a Samsung Galaxy A14 (real phone; the widget settings screen and its preview, the new icons, the wind arrow, the “Block height” slider). Not checked: the real widget on the home screen in every size, the new icons on a real forecast of showers and snowfall, a light backing, Fahrenheit, old Android versions, the car radio layout on a real car radio, the alarm on Xiaomi and HyperOS, the “Nepogoda - ADB” module on Xiaomi, with root and below Android 11, the animated widget on weak phones and TV boxes and its battery use, the “Watch” module on a real watch, the clock with a custom font, a TV box, Android 6, services that need your own key.
+Android 6.0 or newer. Version 31.0 was checked on a Samsung Galaxy A14 (real phone; the weather service credit in the “Weather + days” view on a real widget, the “Channel widgets” module with a stand-in provider). Not checked: calendar events (tomorrow, now, all-day), the 12-hour format, several calendars, the alarm on a real Xiaomi and HyperOS, the “Channel widgets” module with the real TV provider, poster loading from the network and the permission grant over Wi-Fi on a TV, a launcher with widgets on a TV, the “Nepogoda - ADB” module on Xiaomi, with root and below Android 11, the animated widget on weak phones and TV boxes and its battery use, the “Watch” module on a real watch, the clock with a custom font, a TV box, Android 6, services that need your own key.
 
 Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font License and Apache 2.0.
 
