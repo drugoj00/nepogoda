@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 28.0.** [MyNepogoda-28.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 29.0.** [MyNepogoda-29.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `ab9aaf235af9a826ab276919943265ccbbf29c35ebe08d338acfc010a28b874e`
+SHA-256: `6c8361b29b7d54013d6d3e1f4728bec46497c64d827e85954a27f26b9c59dd4a`
 
 ## Features
 
@@ -39,6 +39,9 @@ SHA-256: `ab9aaf235af9a826ab276919943265ccbbf29c35ebe08d338acfc010a28b874e`
 - TV screensaver module: the TV screensaver opens the Picture by hours
 - Screensaver sound module: a calm melody or your own file with its own volume while the Picture by hours or the screensaver is on screen
 - “Nepogoda - ADB” module (no icon): once gives the app access to the system alarm list (Wi-Fi debugging on Android 11 and newer, root, or two commands from a computer), so the widget can show the alarm on Xiaomi and HyperOS
+- “Live icons” module (no icon): moving weather icons, a live widget for the home screen and a forecast screen (sun rays turn, clouds drift, rain and snow fall, lightning flashes, stars twinkle at night); uses battery while the widget is on screen
+- “Flip clock” module (no icon): a clock with a real digit flip, full screen and as a screensaver, with a screen guard against burn-in
+- “Watch” module (no icon): a flip clock and a weather icon on a Wear OS smartwatch; installs the watch app over Wi-Fi and sends the forecast to the watch (needs a Wear OS watch and Google services)
 - Captions on the wallpaper can be moved anywhere; with the Fishing module the widget shows a bite bar under each day and a pressure arrow
 - Wallpapers from the internet: picture of the day or random (Wikimedia Commons, NASA, Openverse; Pexels and Unsplash with your key)
 - Weather in the notification bar with the temperature on the icon
@@ -66,7 +69,7 @@ SHA-256: `ab9aaf235af9a826ab276919943265ccbbf29c35ebe08d338acfc010a28b874e`
 
 ## Requirements
 
-Android 6.0 or newer. Version 28.0 was checked on a Samsung Galaxy A14 (real phone, real widget on the home screen). Not checked: the alarm on Xiaomi and HyperOS, the “Nepogoda - ADB” module on Xiaomi, with root and below Android 11, the clock with a custom font, a TV box, Android 6, services that need your own key.
+Android 6.0 or newer. Version 29.0 was checked on a Samsung Galaxy A14 (real phone, real widget on the home screen). Not checked: the alarm on Xiaomi and HyperOS, the “Nepogoda - ADB” module on Xiaomi, with root and below Android 11, the animated widget on weak phones and TV boxes and its battery use, the “Watch” module on a real watch (pairing by code and sending the forecast), the clock with a custom font, a TV box, Android 6, services that need your own key.
 
 Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font License and Apache 2.0.
 
