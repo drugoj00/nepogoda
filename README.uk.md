@@ -14,9 +14,9 @@
 
 ## Завантажити
 
-**Версія 33.0.** [MyNepogoda-33.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Усі випуски](https://github.com/drugoj00/nepogoda/releases)
+**Версія 34.0.** [MyNepogoda-34.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Усі випуски](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `93a72440bd81a15f3bef4e8fba7a92b01aceb45667a319b6d341d6330743036d`
+SHA-256: `f4e20576923ba24901e5ceb8daf97a1e0059e27e066509f8fe2e882023587af6`
 
 ## Можливості
 
@@ -72,7 +72,7 @@ SHA-256: `93a72440bd81a15f3bef4e8fba7a92b01aceb45667a319b6d341d6330743036d`
 
 ## Вимоги
 
-Android 6.0 і новіший. Версію 33.0 перевірено на Samsung Galaxy A14 (справжній телефон, справжній віджет на робочому столі, модуль «Непогода - ADB» 1.3 за кодом сполучення), на емуляторах Android 6, 10 і 17 (вигляди віджета, прокручування мишею коліщатком і тягою) та на приставці X98plus (вигляди снігопаду пультом). Не перевірялися: справжній планшет, Honor, Android TV новіший за 11, віджет на приставці, модуль ADB на Xiaomi та з root, служби погоди з вашим ключем.
+Android 6.0 і новіший. Версію 34.0 перевірено на Samsung Galaxy S9 (справжній віджет на робочому столі) та на емуляторах Android 10 і 17 (вигляди віджета, налаштування віджета, прокручування налаштування віджета мишею коліщатком і тягою на Android 17). Не перевірялися: справжній планшет, Honor, Android 6, Android TV новіший за 11, віджет на приставці, модуль ADB на Xiaomi та з root, служби погоди з вашим ключем.
 
 Вбудовані фото: Wikimedia Commons, CC0 та суспільне надбання. Шрифти: SIL Open Font License та Apache 2.0.
 
