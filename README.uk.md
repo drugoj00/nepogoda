@@ -14,9 +14,9 @@
 
 ## Завантажити
 
-**Версія 32.0.** [MyNepogoda-32.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Усі випуски](https://github.com/drugoj00/nepogoda/releases)
+**Версія 33.0.** [MyNepogoda-33.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Усі випуски](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `0dc43c6a616bcc32e2141bea23ec5b35194dc40e0b88fb08ce030d6e084083da`
+SHA-256: `93a72440bd81a15f3bef4e8fba7a92b01aceb45667a319b6d341d6330743036d`
 
 ## Можливості
 
@@ -72,7 +72,7 @@ SHA-256: `0dc43c6a616bcc32e2141bea23ec5b35194dc40e0b88fb08ce030d6e084083da`
 
 ## Вимоги
 
-Android 6.0 і новіший. Версію 32.0 перевірено на Samsung Galaxy A14 (справжній телефон) і на емуляторі Android 17 (сезонні шпалери за всіма дванадцятьма місяцями переведенням дати, прокручування мишею коліщатком і тягою, дуже вузькі вікна). Не перевірялися: Android TV і пульт з модулем «Сезонні шпалери», приставки, Android 6-9, планшети Honor, служби погоди з вашим ключем.
+Android 6.0 і новіший. Версію 33.0 перевірено на Samsung Galaxy A14 (справжній телефон, справжній віджет на робочому столі, модуль «Непогода - ADB» 1.3 за кодом сполучення), на емуляторах Android 6, 10 і 17 (вигляди віджета, прокручування мишею коліщатком і тягою) та на приставці X98plus (вигляди снігопаду пультом). Не перевірялися: справжній планшет, Honor, Android TV новіший за 11, віджет на приставці, модуль ADB на Xiaomi та з root, служби погоди з вашим ключем.
 
 Вбудовані фото: Wikimedia Commons, CC0 та суспільне надбання. Шрифти: SIL Open Font License та Apache 2.0.
 

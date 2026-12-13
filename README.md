@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 32.0.** [MyNepogoda-32.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 33.0.** [MyNepogoda-33.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `0dc43c6a616bcc32e2141bea23ec5b35194dc40e0b88fb08ce030d6e084083da`
+SHA-256: `93a72440bd81a15f3bef4e8fba7a92b01aceb45667a319b6d341d6330743036d`
 
 ## Features
 
@@ -72,7 +72,7 @@ SHA-256: `0dc43c6a616bcc32e2141bea23ec5b35194dc40e0b88fb08ce030d6e084083da`
 
 ## Requirements
 
-Android 6.0 or newer. Version 32.0 was checked on a Samsung Galaxy A14 (real phone) and on an Android 17 emulator (seasonal wallpapers for all twelve months by changing the date, mouse wheel and drag scrolling, very narrow windows). Not checked: Android TV and a remote with the seasonal wallpapers module, TV boxes, Android 6 to 9, Honor tablets, services that need your own key.
+Android 6.0 or newer. Version 33.0 was checked on a Samsung Galaxy A14 (real phone, real widget on the home screen, the “Nepogoda - ADB” module 1.3 with a pairing code), on Android 6, 10 and 17 emulators (widget views, mouse wheel and drag scrolling) and on an X98plus TV box (snowfall kinds with a remote). Not checked: a real tablet, Honor, Android TV newer than 11, the widget on a TV box, the ADB module on Xiaomi and with root, services that need your own key.
 
 Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font License and Apache 2.0.
 

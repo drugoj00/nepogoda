@@ -14,9 +14,9 @@
 
 ## Скачать
 
-**Версия 32.0.** [MyNepogoda-32.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Все выпуски](https://github.com/drugoj00/nepogoda/releases)
+**Версия 33.0.** [MyNepogoda-33.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Все выпуски](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `0dc43c6a616bcc32e2141bea23ec5b35194dc40e0b88fb08ce030d6e084083da`
+SHA-256: `93a72440bd81a15f3bef4e8fba7a92b01aceb45667a319b6d341d6330743036d`
 
 ## Возможности
 
@@ -72,7 +72,7 @@ SHA-256: `0dc43c6a616bcc32e2141bea23ec5b35194dc40e0b88fb08ce030d6e084083da`
 
 ## Требования
 
-Android 6.0 и новее. Версия 32.0 проверена на Samsung Galaxy A14 (настоящий телефон) и на эмуляторе Android 17 (сезонные обои по всем двенадцати месяцам переводом даты, прокрутка мышью колесом и тягой, очень узкие окна). Не проверялись: Android TV и пульт с модулем «Сезонные обои», приставки, Android 6-9, планшеты Honor, службы погоды с вашим ключом.
+Android 6.0 и новее. Версия 33.0 проверена на Samsung Galaxy A14 (настоящий телефон, настоящий виджет на рабочем столе, модуль «Непогода - ADB» 1.3 по коду сопряжения), на эмуляторах Android 6, 10 и 17 (виды виджета, прокрутка мышью колесом и тягой) и на приставке X98plus (виды снегопада пультом). Не проверялись: настоящий планшет, Honor, Android TV новее 11, виджет на приставке, модуль ADB на Xiaomi и с root, службы погоды с вашим ключом.
 
 Встроенные фото: Wikimedia Commons, CC0 и общественное достояние. Шрифты: SIL Open Font License и Apache 2.0.
 
