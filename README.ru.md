@@ -14,9 +14,9 @@
 
 ## Скачать
 
-**Версия 34.0.** [MyNepogoda-34.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Все выпуски](https://github.com/drugoj00/nepogoda/releases)
+**Версия 35.0.** [MyNepogoda-35.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Все выпуски](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `9a5b828ba9880cc03edfd389a7c7e9642d7266b2ce1ba687a43f0d79fd490eb1`
+SHA-256: `8f2f2f249bc7d2e000fe49f1e2bd4667a8484e1271770801d3ee5cf897b8fddd`
 
 ## Возможности
 
@@ -72,7 +72,7 @@ SHA-256: `9a5b828ba9880cc03edfd389a7c7e9642d7266b2ce1ba687a43f0d79fd490eb1`
 
 ## Требования
 
-Android 6.0 и новее. Версия 34.0 проверена на Samsung Galaxy S9 (настоящий виджет на рабочем столе) и на эмуляторах Android 10 и 17 (виды виджета, настройка виджета, прокрутка настройки виджета мышью колесом и тягой на Android 17). Не проверялись: настоящий планшет, Honor, Android 6, Android TV новее 11, виджет на приставке, модуль ADB на Xiaomi и с root, службы погоды с вашим ключом.
+Android 6.0 и новее. Версия 35.0 проверена на Samsung Galaxy A14 (настройка виджета с новым разделом «Размер каждого блока»), на приставке X98plus (та же настройка пультом) и на Pixel 3 с ТВ-рабочим столом (настоящий виджет на столе: размеры блоков и отступы сверху и снизу). Не проверялись: настоящий планшет, Honor, Android 6, Android TV новее 11, виджет «Флип-часы» 1.1 на рабочем столе, модуль ADB на Xiaomi и с root, службы погоды с вашим ключом.
 
 Встроенные фото: Wikimedia Commons, CC0 и общественное достояние. Шрифты: SIL Open Font License и Apache 2.0.
 

@@ -14,9 +14,9 @@
 
 ## Завантажити
 
-**Версія 34.0.** [MyNepogoda-34.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Усі випуски](https://github.com/drugoj00/nepogoda/releases)
+**Версія 35.0.** [MyNepogoda-35.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Усі випуски](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `9a5b828ba9880cc03edfd389a7c7e9642d7266b2ce1ba687a43f0d79fd490eb1`
+SHA-256: `8f2f2f249bc7d2e000fe49f1e2bd4667a8484e1271770801d3ee5cf897b8fddd`
 
 ## Можливості
 
@@ -72,7 +72,7 @@ SHA-256: `9a5b828ba9880cc03edfd389a7c7e9642d7266b2ce1ba687a43f0d79fd490eb1`
 
 ## Вимоги
 
-Android 6.0 і новіший. Версію 34.0 перевірено на Samsung Galaxy S9 (справжній віджет на робочому столі) та на емуляторах Android 10 і 17 (вигляди віджета, налаштування віджета, прокручування налаштування віджета мишею коліщатком і тягою на Android 17). Не перевірялися: справжній планшет, Honor, Android 6, Android TV новіший за 11, віджет на приставці, модуль ADB на Xiaomi та з root, служби погоди з вашим ключем.
+Android 6.0 і новіший. Версію 35.0 перевірено на Samsung Galaxy A14 (налаштування віджета з новим розділом «Розмір кожного блока»), на приставці X98plus (те саме налаштування пультом) та на Pixel 3 з ТВ-робочим столом (справжній віджет на столі: розміри блоків і відступи зверху та знизу). Не перевірялися: справжній планшет, Honor, Android 6, Android TV новіший за 11, віджет «Флип-часы» 1.1 на робочому столі, модуль ADB на Xiaomi та з root, служби погоди з вашим ключем.
 
 Вбудовані фото: Wikimedia Commons, CC0 та суспільне надбання. Шрифти: SIL Open Font License та Apache 2.0.
 

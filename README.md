@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 34.0.** [MyNepogoda-34.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 35.0.** [MyNepogoda-35.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `9a5b828ba9880cc03edfd389a7c7e9642d7266b2ce1ba687a43f0d79fd490eb1`
+SHA-256: `8f2f2f249bc7d2e000fe49f1e2bd4667a8484e1271770801d3ee5cf897b8fddd`
 
 ## Features
 
@@ -72,7 +72,7 @@ SHA-256: `9a5b828ba9880cc03edfd389a7c7e9642d7266b2ce1ba687a43f0d79fd490eb1`
 
 ## Requirements
 
-Android 6.0 or newer. Version 34.0 was checked on a Samsung Galaxy S9 (real widget on the home screen) and on Android 10 and 17 emulators (widget views, widget settings, mouse wheel and drag scrolling of the widget settings on Android 17). Not checked: a real tablet, Honor, Android 6, Android TV newer than 11, the widget on a TV box, the ADB module on Xiaomi and with root, services that need your own key.
+Android 6.0 or newer. Version 35.0 was checked on a Samsung Galaxy A14 (widget settings with the new “Size of each block” section), on an X98plus TV box (the same settings with a remote) and on a Pixel 3 with a TV home screen (the real widget on the home screen: block sizes and the top and bottom margins). Not checked: a real tablet, Honor, Android 6, Android TV newer than 11, the “Flip clock” 1.1 widget on the home screen, the ADB module on Xiaomi and with root, services that need your own key.
 
 Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font License and Apache 2.0.
 
