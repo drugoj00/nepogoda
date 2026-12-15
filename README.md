@@ -16,7 +16,7 @@
 
 **Version 36.0.** [MyNepogoda-36.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `0a2d95199db2f0cb92ca6c2828a3b19b33e2cb7ecca16ab3e3e746f026cd9b58`
+SHA-256: `f2891eb6ffafce9ab04c68eeb3255248561113b15fdbdbe12ae74e5eff0ca182`
 
 ## Features
 
@@ -30,7 +30,7 @@ SHA-256: `0a2d95199db2f0cb92ca6c2828a3b19b33e2cb7ecca16ab3e3e746f026cd9b58`
 - “My places” tab: favorite places with your own names, switched from the forecast in one tap
 - Forecast text size 100, 115, 130 or 150 % (buttons and the interface do not change)
 - Widgets in 10 sizes and 10 looks; forecast by days, by hours or every 3 hours; the clock, the city name and the divider line can be hidden; wind direction, last update time and your own color (palette and color code)
-- 54 fonts for the clock and the text, your own TTF or OTF file, 6 weather icon sets, your own color for each label of the widget, a backdrop with its own color and transparency
+- 54 fonts for the clock and the text, your own TTF or OTF file, 9 weather icon sets, your own color for each label of the widget, a backdrop with its own color and transparency
 - A tap on the clock, the date, the temperature and icon, the place, the wind, the details line or the daily forecast makes the widget start your own app, open the forecast, refresh it or switch the layout
 - Live wallpapers with sun, moon phases, stars, clouds, rain, snow, storm, fog and frost; every effect has its own settings
 - Add-ons installed from the app: precipitation map, globe and Constructor (your own weather screen built from blocks, usable as a live wallpaper)
@@ -72,7 +72,7 @@ SHA-256: `0a2d95199db2f0cb92ca6c2828a3b19b33e2cb7ecca16ab3e3e746f026cd9b58`
 
 ## Requirements
 
-Android 6.0 or newer. Version 36.0 was checked on a Samsung Galaxy A14 (widget settings with the new label colors and backdrop strips in portrait and landscape, °F, and the real widget on the home screen), on an X98plus TV box (the same settings with a remote), on a Pixel 3 with a TV home screen, on a Galaxy S9 and a Galaxy A7 (2018), on two more TV boxes and on a tablet emulator (Android 16). Not checked: a real tablet and a remote on a tablet, your own font as a picture with label colors, Honor, Android 6, Android TV newer than 11, the ADB module on Xiaomi and with root, services that need your own key.
+Android 6.0 or newer. Version 36.0 was checked on a Samsung Galaxy A14 (widget settings with the new label colors and backdrop strips in portrait and landscape, °F, and the real widget on the home screen), on an X98plus TV box (the same settings with a remote), on a Pixel 3 with a TV home screen, on a Galaxy S9 and a Galaxy A7 (2018), on two more TV boxes and on a tablet emulator (Android 16). Not checked: the new icon sets on a real tablet and in the add-on modules, a real tablet and a remote on a tablet, your own font as a picture with label colors, Honor, Android 6, Android TV newer than 11, the ADB module on Xiaomi and with root, services that need your own key.
 
 Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font License and Apache 2.0.
 
