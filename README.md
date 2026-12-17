@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 37.0.** [MyNepogoda-37.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 38.0.** [MyNepogoda-38.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `daa9910b15510e01592660323079d401ffeb324d0687afaab9c3c91feb9ae187`
+SHA-256: `18f9f1b841d4d9fcbe0d669d1a023679991711816faec1a414d98cac06bf9fb9`
 
 ## Features
 
