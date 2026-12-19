@@ -14,9 +14,9 @@
 
 ## Завантажити
 
-**Версія 39.0.** [MyNepogoda-39.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Усі випуски](https://github.com/drugoj00/nepogoda/releases)
+**Версія 40.0.** [MyNepogoda-40.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Усі випуски](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `435d2fe07478964aed717179ade9108c709468047b596e1f719a26b97f061d1c`
+SHA-256: `600a69440de3c310a194d0a9e42de7017e43334b4496f4827dc9a61bcbbaf258`
 
 ## Можливості
 
