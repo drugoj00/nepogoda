@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 40.0.** [MyNepogoda-40.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 41.0.** [MyNepogoda-41.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `600a69440de3c310a194d0a9e42de7017e43334b4496f4827dc9a61bcbbaf258`
+SHA-256: `f59ef120a118bd2e2bbae7aa16f8ee1dcd17bfeb7be7b629dcb9f4cbd12bdc56`
 
 ## Features
 
