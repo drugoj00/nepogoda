@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 41.0.** [MyNepogoda-41.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 42.0.** [MyNepogoda-42.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `a92ce02205651fedc4eee4e0d6b9dc1035686bbb34b99eec8218fdf52bb9481d`
+SHA-256: `ff8c256dcbbcf220b42ac4fcc4e9ae371528b4cb2f8c5d402c70ec8a0ffe2bf2`
 
 ## Features
 
@@ -35,6 +35,8 @@ SHA-256: `a92ce02205651fedc4eee4e0d6b9dc1035686bbb34b99eec8218fdf52bb9481d`
 - Live wallpapers with sun, moon phases, stars, clouds, rain, snow, storm, fog and frost; every effect has its own settings
 - Add-ons installed from the app: precipitation map, globe and Constructor (your own weather screen built from blocks, usable as a live wallpaper)
 - Fishing module (installed from the app): bite forecast, fish, rods and venomous fish
+- Driver module (installed from the app): the morning road (black ice, freezing rain, crosswind), tyre change timer, frost preparation, car wash index and date reminders
+- Hunting module (installed from the app): game activity by hour, barometer, wind and scent, fresh snow and crust, night visibility
 - TV desktop module (installed from the app): the Home button on the TV opens the Picture by hours, Back shows the list of apps
 - TV screensaver module: the TV screensaver opens the Picture by hours
 - Screensaver sound module: a calm melody or your own file with its own volume while the Picture by hours or the screensaver is on screen
