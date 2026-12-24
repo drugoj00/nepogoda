@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 42.0.** [MyNepogoda-42.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 43.0.** [MyNepogoda-43.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `ff8c256dcbbcf220b42ac4fcc4e9ae371528b4cb2f8c5d402c70ec8a0ffe2bf2`
+SHA-256: `768b2e66e8a407b3ad0e059b6b06e86bf2479c48bb38e7c7fa333c1d289a874b`
 
 ## Features
 
@@ -42,7 +42,7 @@ SHA-256: `ff8c256dcbbcf220b42ac4fcc4e9ae371528b4cb2f8c5d402c70ec8a0ffe2bf2`
 - Screensaver sound module: a calm melody or your own file with its own volume while the Picture by hours or the screensaver is on screen
 - “Nepogoda - ADB” module (no icon): once gives the app access to the system alarm list (Wi-Fi debugging on Android 11 and newer, root, or two commands from a computer), so the widget can show the alarm on Xiaomi and HyperOS
 - “Live icons” module (no icon): moving weather icons, a live widget for the home screen and a forecast screen (sun rays turn, clouds drift, rain and snow fall, lightning flashes, stars twinkle at night); uses battery while the widget is on screen
-- “Flip clock” module (no icon): a clock with a real digit flip, full screen and as a screensaver, with a screen guard against burn-in
+- “Flip clock” module: a clock with a real digit flip, full screen and as a screensaver, with a screen guard against burn-in; weather under the clock on a panel (works without My Nepogoda too), the “Flip clock” and “Flip clock with weather” widgets, your own icon set from a zip
 - “Watch” module (no icon): a flip clock and a weather icon on a Wear OS smartwatch; installs the watch app over Wi-Fi and sends the forecast to the watch (needs a Wear OS watch and Google services)
 - “Forecast chart” module (no icon): a 4x2 widget with a temperature line, an area of precipitation probability, weather icons and day or hour labels; a tap switches days and hours
 - “Channel widgets” module (no icon): a widget with cards of channels from other Android TV apps (what to watch next); needs a launcher with widgets; the permission to read channels is given by the “Nepogoda - ADB” module or by one command
