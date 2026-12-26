@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 43.0.** [MyNepogoda-43.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 44.0.** [MyNepogoda-44.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `9dd3b136dd95f32f66bce3adc1f001930f06569e6f3612c1db013c466c2bd81e`
+SHA-256: `07a511b37b4640acaed93fb06ba105ea7c162b851e6b1932fa1171343a8e2f8f`
 
 ## Features
 
@@ -29,7 +29,7 @@ SHA-256: `9dd3b136dd95f32f66bce3adc1f001930f06569e6f3612c1db013c466c2bd81e`
 - Text on the picture in live wallpaper and screensaver: clock, city, temperature, wind, pressure; large, medium or small
 - “My places” tab: favorite places with your own names, switched from the forecast in one tap
 - Forecast text size 100, 115, 130 or 150 % (buttons and the interface do not change)
-- Widgets in 10 sizes and 10 looks; forecast by days, by hours or every 3 hours; the clock, the city name and the divider line can be hidden; wind direction, last update time and your own color (palette and color code)
+- Widgets in 10 sizes and 11 looks; forecast by days, by hours or every 3 hours; the clock, the city name and the divider line can be hidden; wind direction, last update time and your own color (palette and color code)
 - 54 fonts for the clock and the text, your own TTF or OTF file, 9 weather icon sets, your own color for each label of the widget, a backdrop with its own color and transparency
 - A tap on the clock, the date, the temperature and icon, the place, the wind, the details line or the daily forecast makes the widget start your own app, open the forecast, refresh it or switch the layout
 - Live wallpapers with sun, moon phases, stars, clouds, rain, snow, storm, fog and frost; every effect has its own settings
