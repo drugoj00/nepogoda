@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 44.0.** [MyNepogoda-44.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 45.0.** [MyNepogoda-45.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `07a511b37b4640acaed93fb06ba105ea7c162b851e6b1932fa1171343a8e2f8f`
+SHA-256: `3f622c876a2ad0a7f32d66a497fddce01be2a75c7971df6bf5d9f9eacde1cc48`
 
 ## Features
 
@@ -29,11 +29,11 @@ SHA-256: `07a511b37b4640acaed93fb06ba105ea7c162b851e6b1932fa1171343a8e2f8f`
 - Text on the picture in live wallpaper and screensaver: clock, city, temperature, wind, pressure; large, medium or small
 - “My places” tab: favorite places with your own names, switched from the forecast in one tap
 - Forecast text size 100, 115, 130 or 150 % (buttons and the interface do not change)
-- Widgets in 10 sizes and 11 looks; forecast by days, by hours or every 3 hours; the clock, the city name and the divider line can be hidden; wind direction, last update time and your own color (palette and color code)
+- Widgets in 10 sizes and 10 looks, plus your own look with the Constructor module; forecast by days, by hours or every 3 hours; the clock, the city name and the divider line can be hidden; wind direction, last update time and your own color (palette and color code)
 - 54 fonts for the clock and the text, your own TTF or OTF file, 9 weather icon sets, your own color for each label of the widget, a backdrop with its own color and transparency
 - A tap on the clock, the date, the temperature and icon, the place, the wind, the details line or the daily forecast makes the widget start your own app, open the forecast, refresh it or switch the layout
 - Live wallpapers with sun, moon phases, stars, clouds, rain, snow, storm, fog and frost; every effect has its own settings
-- Add-ons installed from the app: precipitation map, globe and Constructor (your own weather screen built from blocks, usable as a live wallpaper)
+- Add-ons installed from the app: precipitation map, globe and Constructor (your own weather screen built from blocks, usable as a live wallpaper, and your own home screen widget with digital and analog clocks)
 - Fishing module (installed from the app): bite forecast, fish, rods and venomous fish
 - Driver module (installed from the app): the morning road (black ice, freezing rain, crosswind), tyre change timer, frost preparation, car wash index and date reminders
 - Hunting module (installed from the app): game activity by hour, barometer, wind and scent, fresh snow and crust, night visibility
@@ -46,6 +46,7 @@ SHA-256: `07a511b37b4640acaed93fb06ba105ea7c162b851e6b1932fa1171343a8e2f8f`
 - “Watch” module (no icon): a flip clock and a weather icon on a Wear OS smartwatch; installs the watch app over Wi-Fi and sends the forecast to the watch (needs a Wear OS watch and Google services)
 - “Forecast chart” module (no icon): a 4x2 widget with a temperature line, an area of precipitation probability, weather icons and day or hour labels; a tap switches days and hours
 - “Channel widgets” module (no icon): a widget with cards of channels from other Android TV apps (what to watch next); needs a launcher with widgets; the permission to read channels is given by the “Nepogoda - ADB” module or by one command
+- “Notifications” module (no icon): icons of unread notifications with their count in the clock widget, with a choice of apps; message texts are not read (needs notification access)
 - “Seasonal wallpapers” module (no icon): your photos for each season, the background changes by itself
 - Captions on the wallpaper can be moved anywhere; with the Fishing module the widget shows a bite bar under each day and a pressure arrow
 - Wallpapers from the internet: picture of the day or random (Wikimedia Commons, NASA, Openverse; Pexels and Unsplash with your key)
