@@ -16,7 +16,7 @@
 
 **Версия 46.0.** [MyNepogoda-46.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Все выпуски](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `d31272d0183847833f90baa934826883e743a27fdee2579cb8459cc1c1975d1f`
+SHA-256: `fd92681a5a4e3d00ccc2c7d8a3142cd813478749a2afd3dce96d19ca2a4b3d2d`
 
 ## Возможности
 
