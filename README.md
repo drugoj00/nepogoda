@@ -33,7 +33,7 @@ SHA-256: `7181c87521d435f6a8a4a5b55714e70589ef842b7f8525a61b53d811aee05d7b`
 - 54 fonts for the clock and the text, your own TTF or OTF file, 9 weather icon sets, your own color for each label of the widget, a backdrop with its own color and transparency
 - A tap on the clock, the date, the temperature and icon, the place, the wind, the details line or the daily forecast makes the widget start your own app, open the forecast, refresh it or switch the layout
 - Live wallpapers with sun, moon phases, stars, clouds, rain, snow, storm, fog and frost; every effect has its own settings
-- Add-ons installed from the app: precipitation map, globe and Constructor (your own weather screen built from blocks, usable as a live wallpaper, and your own home screen widget with digital and analog clocks)
+- Add-ons installed from the app: precipitation map, globe and Constructor (your own weather screen built from blocks, usable as a live wallpaper, and your own home screen widget with digital and analog clocks, a calendar and event lists from the Fishing, Hunting and For the driver modules)
 - Fishing module (installed from the app): bite forecast, fish, rods and venomous fish
 - Driver module (installed from the app): the morning road (black ice, freezing rain, crosswind), tyre change timer, frost preparation, car wash index and date reminders
 - Hunting module (installed from the app): game activity by hour, barometer, wind and scent, fresh snow and crust, night visibility
@@ -42,7 +42,7 @@ SHA-256: `7181c87521d435f6a8a4a5b55714e70589ef842b7f8525a61b53d811aee05d7b`
 - Screensaver sound module: a calm melody or your own file with its own volume while the Picture by hours or the screensaver is on screen
 - “Nepogoda - ADB” module (no icon): once gives the app access to the system alarm list (Wi-Fi debugging on Android 11 and newer, root, or two commands from a computer), so the widget can show the alarm on Xiaomi and HyperOS
 - “Live icons” module (no icon): moving weather icons, a live widget for the home screen and a forecast screen (sun rays turn, clouds drift, rain and snow fall, lightning flashes, stars twinkle at night); uses battery while the widget is on screen
-- "Calendar" module (standalone, Android 5 and newer): year, month, week, day, reminders, holidays and widgets; takes events from the Fishing, Hunting and For the driver modules
+- "Calendar" module (standalone, Android 5 and newer): year, month, week, day, reminders, holidays and widgets, a separate color for each day of the week; takes events from the Fishing, Hunting and For the driver modules
 - “Flip clock” module: a clock with a real digit flip, full screen and as a screensaver, with a screen guard against burn-in; weather under the clock on a panel (works without My Nepogoda too), the “Flip clock” and “Flip clock with weather” widgets, your own icon set from a zip
 - “Watch” module (no icon): a flip clock and a weather icon on a Wear OS smartwatch; installs the watch app over Wi-Fi and sends the forecast to the watch (needs a Wear OS watch and Google services)
 - “Forecast chart” module (no icon): a 4x2 widget with a temperature line, an area of precipitation probability, weather icons and day or hour labels; a tap switches days and hours
