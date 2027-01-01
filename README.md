@@ -14,9 +14,9 @@
 
 ## Download
 
-**Version 46.0.** [MyNepogoda-46.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
+**Version 47.0.** [MyNepogoda-47.0.apk](https://github.com/drugoj00/nepogoda/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/nepogoda/releases)
 
-SHA-256: `fd92681a5a4e3d00ccc2c7d8a3142cd813478749a2afd3dce96d19ca2a4b3d2d`
+SHA-256: `2cda666503cfaa53d2ca1a68e019d08adfcec24d8a4c823680d95be21b40432c`
 
 ## Features
 
@@ -42,6 +42,7 @@ SHA-256: `fd92681a5a4e3d00ccc2c7d8a3142cd813478749a2afd3dce96d19ca2a4b3d2d`
 - Screensaver sound module: a calm melody or your own file with its own volume while the Picture by hours or the screensaver is on screen
 - “Nepogoda - ADB” module (no icon): once gives the app access to the system alarm list (Wi-Fi debugging on Android 11 and newer, root, or two commands from a computer), so the widget can show the alarm on Xiaomi and HyperOS
 - “Live icons” module (no icon): moving weather icons, a live widget for the home screen and a forecast screen (sun rays turn, clouds drift, rain and snow fall, lightning flashes, stars twinkle at night); uses battery while the widget is on screen
+- "Calendar" module (standalone, Android 5 and newer): year, month, week, day, reminders, holidays and widgets; takes events from the Fishing, Hunting and For the driver modules
 - “Flip clock” module: a clock with a real digit flip, full screen and as a screensaver, with a screen guard against burn-in; weather under the clock on a panel (works without My Nepogoda too), the “Flip clock” and “Flip clock with weather” widgets, your own icon set from a zip
 - “Watch” module (no icon): a flip clock and a weather icon on a Wear OS smartwatch; installs the watch app over Wi-Fi and sends the forecast to the watch (needs a Wear OS watch and Google services)
 - “Forecast chart” module (no icon): a 4x2 widget with a temperature line, an area of precipitation probability, weather icons and day or hour labels; a tap switches days and hours
